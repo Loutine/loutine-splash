@@ -39,7 +39,7 @@
 (defcustom Loutine-splash-user-key-bind
   '(("q" kill-current-buffer "Quit")
     ("c" open-config-file "Open Config File")
-    ("r" counsel-recentf "Recent File")
+    ("r" consult-recent-file "Recent File")
     ("t" telega-persp "Telega"))
   "he user-setup keybind"
   :group 'Loutine-splash
